@@ -1,3 +1,4 @@
 .vscode
-.pyc
+*.pyc
 __pycache__
+*.pdf
