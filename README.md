@@ -33,6 +33,7 @@ Numbered practice files, one per topic, following Corey Schafer's Python beginne
 | `13 Creating environment Variable.md` | Notes on Environment Variables |
 | `14 OS Module.py` | OS Module and Path Method |
 | `15 Reading and Writting to Files.py` | Reading and Writting to Files |
+| `16 Automate Parsing and Renaming of Files.py` | Renaming and Automate Parsing of Files |
 
 ## How to Run
 
