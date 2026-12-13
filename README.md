@@ -32,6 +32,7 @@ Numbered practice files, one per topic, following Corey Schafer's Python beginne
 | `12 Import Modules and Explore the standard LIbrary.py` | Modules and The Standard Library |
 | `13 Creating environment Variable.md` | Notes on Environment Variables |
 | `14 OS Module.py` | OS Module and Path Method |
+| `15 Reading and Writting to Files.py` | Reading and Writting to Files |
 
 ## How to Run
 
