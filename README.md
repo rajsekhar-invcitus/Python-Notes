@@ -34,6 +34,8 @@ Numbered practice files, one per topic, following Corey Schafer's Python beginne
 | `14 OS Module.py` | OS Module and Path Method |
 | `15 Reading and Writting to Files.py` | Reading and Writting to Files |
 | `16 Automate Parsing and Renaming of Files.py` | Renaming and Automate Parsing of Files |
+|`17 Datetime.py` | Working with Dates, Times, Timedeltas and Timezones |
+|`18 Calendar Module.py` | Printing Calendars, Finding Leap Years and Weekdays |
 
 ## How to Run
 
