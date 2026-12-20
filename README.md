@@ -29,11 +29,11 @@ Numbered practice files, one per topic, following Corey Schafer's Python beginne
 | `09 Looping ! Iteration.py` | Loops and Iteration |
 | `10 Functions.py` | Functions |
 | `11 Variable ! Scope.py` | Variables and scope |
-| `12 Import Modules and Explore the standard LIbrary.py` | Modules and The Standard Library |
+| `12 Import Modules ! Explore the standard LIbrary.py` | Modules and The Standard Library |
 | `13 Creating environment Variable.md` | Notes on Environment Variables |
 | `14 OS Module.py` | OS Module and Path Method |
-| `15 Reading and Writting to Files.py` | Reading and Writting to Files |
-| `16 Automate Parsing and Renaming of Files.py` | Renaming and Automate Parsing of Files |
+| `15 Reading ! Writting to Files.py` | Reading and Writting to Files |
+| `16 Automate Parsing ! Renaming of Files.py` | Renaming and Automate Parsing of Files |
 |`17 Datetime.py` | Working with Dates, Times, Timedeltas and Timezones |
 |`18 Calendar Module.py` | Printing Calendars, Finding Leap Years and Weekdays |
 |`19 Datetime.py` | Dates, Times, Timedeltas and Time Zones with the pytz Module |
