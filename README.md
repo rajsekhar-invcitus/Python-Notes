@@ -36,6 +36,12 @@ Numbered practice files, one per topic, following Corey Schafer's Python beginne
 | `16 Automate Parsing and Renaming of Files.py` | Renaming and Automate Parsing of Files |
 |`17 Datetime.py` | Working with Dates, Times, Timedeltas and Timezones |
 |`18 Calendar Module.py` | Printing Calendars, Finding Leap Years and Weekdays |
+|`19 Datetime.py` | Dates, Times, Timedeltas and Time Zones with the pytz Module |
+|`20 Sorting.py` | Sorting Lists, Tuples and Dictionaries with sort(), sorted() and Custom Keys |
+|`21 Try-Except.md` | Handling Errors with try, except, else and finally |
+|`22 Requests.py` | Making HTTP Requests, Working with Responses and Downloading Data |
+|`23 Virtual Environments.md` | Creating, Activating and Managing Virtual Environments with venv and pip |
+|`24 Five Common Python Mistakes.md` | Five Common Beginner Mistakes and How to Avoid Them |
 
 ## How to Run
 
