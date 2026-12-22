@@ -1,7 +1,0 @@
-.vscode
-*.pyc
-__pycache__
-*.pdf
-*.csv
-.py
-.gitignore
