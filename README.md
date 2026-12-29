@@ -42,6 +42,7 @@ Numbered practice files, one per topic, following Corey Schafer's Python beginne
 |`22 Requests.py` | Making HTTP Requests, Working with Responses and Downloading Data |
 |`23 Virtual Environments.md` | Creating, Activating and Managing Virtual Environments with venv and pip |
 |`24 Five Common Python Mistakes.md` | Five Common Beginner Mistakes and How to Avoid Them |
+|`25 Comprehensions.py` | List, Dictionary, Set Comprehensions and Generator Expressions |
 
 ## How to Run
 
