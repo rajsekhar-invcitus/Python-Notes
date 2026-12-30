@@ -58,3 +58,35 @@ sentes = f'{my_date: %B %d, %Y} fell on a {my_date: %A } and was the {my_date: %
 #sentes = '{0: %B %d, %Y} fell on a {0: %A } and was the {0: %j} day of the year.'.format(my_date)
 """Here the format function will cause error as only one palceholder is provided to avoid it use placeholders index"""
 print(sentes)
+
+
+'''F-Strings (Python 3.6 or higher)'''
+# Put a small f before the opening quote and write variables directly inside {}.
+# No need to look back and forth between placeholders and format() arguments.
+first_name = 'Raj'
+print(f'My name is {first_name}')
+
+# Quotes: use different quotes outside and inside to avoid a SyntaxError.
+# (Python 3.12+ allows the same quotes, older versions do not.)
+print(f"My name is {person['name']}")
+
+
+'''Zero Padding'''
+# {n:02} -> at least 2 digits, filled with leading zeros (01, 02 ... 10)
+# {n:03} -> at least 3 digits (001, 002 ... 010)
+for n in range(1, 11):          # 1 to 10 (the stop value is not included)
+    print(f'The number is {n:02}')
+
+
+'''Floating Point Precision'''
+# {value:.Nf} -> exactly N digits after the decimal point (rounded)
+print(f'Pi is equal to {pi:.2f}')   # 3.14
+print(f'Pi is equal to {pi:.3f}')   # 3.142
+print(f'Pi is equal to {pi:.4f}')   # 3.1416
+
+
+'''Date Formatting with f-strings'''
+# %B = full month name, %d = 2-digit day, %Y = 4-digit year
+# Do not put a space after ':' or it shows up in the output.
+birthday = datetime.datetime(1990, 1, 1)
+print(f'Jenn has a birthday on {birthday:%B %d, %Y}')   # January 01, 1990
